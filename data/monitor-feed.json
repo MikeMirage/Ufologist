@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T02:54:18Z",
-  "lastSuccessfulAt": "2026-12-07T02:54:18Z",
+  "generatedAt": "2026-12-07T13:17:59Z",
+  "lastSuccessfulAt": "2026-12-07T13:17:59Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:54:18Z",
-      "lastSuccessAt": "2026-12-07T02:54:18Z",
-      "lastPublishedAt": "2026-12-06T05:05:00Z",
-      "itemCount": 46,
+      "checkedAt": "2026-12-07T13:17:59Z",
+      "lastSuccessAt": "2026-12-07T13:17:59Z",
+      "lastPublishedAt": "2026-12-07T05:05:00Z",
+      "itemCount": 47,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-07T02:54:18Z",
+      "checkedAt": "2026-12-07T13:17:59Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:54:18Z",
-      "lastSuccessAt": "2026-12-07T02:54:18Z",
+      "checkedAt": "2026-12-07T13:17:59Z",
+      "lastSuccessAt": "2026-12-07T13:17:59Z",
       "lastPublishedAt": "2026-11-30T18:15:57Z",
       "itemCount": 5,
       "error": null,
@@ -54,12 +54,13 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "error",
-      "checkedAt": "2026-12-07T02:54:18Z",
-      "lastSuccessAt": "2026-12-06T03:55:51Z",
+      "status": "ok",
+      "checkedAt": "2026-12-07T13:17:59Z",
+      "lastSuccessAt": "2026-12-07T13:17:59Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "error": null,
+      "fetchedItemCount": 20
     },
     {
       "id": "nara",
@@ -105,6 +106,21 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-61268f68d6631dfda838",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "publishedAt": "2026-12-07T05:05:00Z",
+      "ingestedAt": "2026-12-07T13:17:59Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-5f8dbf4080f2301679d2",
       "sourceId": "nasa",
