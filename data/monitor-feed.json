@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:43:25Z",
-  "lastSuccessfulAt": "2026-12-10T03:43:25Z",
+  "generatedAt": "2026-12-10T18:57:54Z",
+  "lastSuccessfulAt": "2026-12-10T18:57:54Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-10T03:43:25Z",
-      "lastSuccessAt": "2026-12-10T03:43:25Z",
-      "lastPublishedAt": "2026-12-09T23:16:19Z",
-      "itemCount": 52,
+      "checkedAt": "2026-12-10T18:57:54Z",
+      "lastSuccessAt": "2026-12-10T18:57:54Z",
+      "lastPublishedAt": "2026-12-10T16:30:00Z",
+      "itemCount": 54,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-10T03:43:25Z",
+      "checkedAt": "2026-12-10T18:57:54Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-10T03:43:25Z",
-      "lastSuccessAt": "2026-12-10T03:43:25Z",
+      "checkedAt": "2026-12-10T18:57:54Z",
+      "lastSuccessAt": "2026-12-10T18:57:54Z",
       "lastPublishedAt": "2026-12-08T13:19:37Z",
       "itemCount": 5,
       "error": null,
@@ -54,12 +54,13 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "error",
-      "checkedAt": "2026-12-10T03:43:25Z",
-      "lastSuccessAt": "2026-12-09T12:45:11Z",
+      "status": "ok",
+      "checkedAt": "2026-12-10T18:57:54Z",
+      "lastSuccessAt": "2026-12-10T18:57:54Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "TimeoutError: The read operation timed out"
+      "error": null,
+      "fetchedItemCount": 20
     },
     {
       "id": "nara",
@@ -105,6 +106,36 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-eaece3eb70d3431ba1c1",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "publishedAt": "2026-12-10T05:05:00Z",
+      "ingestedAt": "2026-12-10T18:57:54Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-0b09f004d031e527f3fa",
+      "sourceId": "nasa",
+      "title": "A Wet Turnaround for the Four Corners",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "publishedAt": "2026-12-10T05:01:00Z",
+      "ingestedAt": "2026-12-10T18:57:54Z",
+      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-a3f49b5fe99b1a1474b3",
       "sourceId": "nasa",
