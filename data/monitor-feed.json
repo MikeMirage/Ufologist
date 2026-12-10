@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:45:11Z",
-  "lastSuccessfulAt": "2026-12-09T12:45:11Z",
+  "generatedAt": "2026-12-10T03:43:25Z",
+  "lastSuccessfulAt": "2026-12-10T03:43:25Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-09T12:45:11Z",
-      "lastSuccessAt": "2026-12-09T12:45:11Z",
-      "lastPublishedAt": "2026-12-09T05:05:00Z",
-      "itemCount": 50,
+      "checkedAt": "2026-12-10T03:43:25Z",
+      "lastSuccessAt": "2026-12-10T03:43:25Z",
+      "lastPublishedAt": "2026-12-09T23:16:19Z",
+      "itemCount": 52,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-09T12:45:11Z",
+      "checkedAt": "2026-12-10T03:43:25Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-09T12:45:11Z",
-      "lastSuccessAt": "2026-12-09T12:45:11Z",
+      "checkedAt": "2026-12-10T03:43:25Z",
+      "lastSuccessAt": "2026-12-10T03:43:25Z",
       "lastPublishedAt": "2026-12-08T13:19:37Z",
       "itemCount": 5,
       "error": null,
@@ -54,13 +54,12 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "ok",
-      "checkedAt": "2026-12-09T12:45:11Z",
+      "status": "error",
+      "checkedAt": "2026-12-10T03:43:25Z",
       "lastSuccessAt": "2026-12-09T12:45:11Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": null,
-      "fetchedItemCount": 20
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "id": "nara",
@@ -106,6 +105,36 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-a3f49b5fe99b1a1474b3",
+      "sourceId": "nasa",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "publishedAt": "2026-12-09T20:41:16Z",
+      "ingestedAt": "2026-12-10T03:43:25Z",
+      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-e929e47aa70bb7580f54",
+      "sourceId": "nasa",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "publishedAt": "2026-12-09T17:33:54Z",
+      "ingestedAt": "2026-12-10T03:43:25Z",
+      "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet…",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-2ed31f850f57be98dd77",
       "sourceId": "nasa",
