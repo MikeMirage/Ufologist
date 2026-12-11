@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:57:54Z",
-  "lastSuccessfulAt": "2026-12-10T18:57:54Z",
+  "generatedAt": "2026-12-11T09:43:24Z",
+  "lastSuccessfulAt": "2026-12-11T09:43:24Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-10T18:57:54Z",
-      "lastSuccessAt": "2026-12-10T18:57:54Z",
-      "lastPublishedAt": "2026-12-10T16:30:00Z",
-      "itemCount": 54,
+      "checkedAt": "2026-12-11T09:43:24Z",
+      "lastSuccessAt": "2026-12-11T09:43:24Z",
+      "lastPublishedAt": "2026-12-11T05:05:00Z",
+      "itemCount": 55,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-10T18:57:54Z",
+      "checkedAt": "2026-12-11T09:43:24Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-10T18:57:54Z",
-      "lastSuccessAt": "2026-12-10T18:57:54Z",
+      "checkedAt": "2026-12-11T09:43:24Z",
+      "lastSuccessAt": "2026-12-11T09:43:24Z",
       "lastPublishedAt": "2026-12-08T13:19:37Z",
       "itemCount": 5,
       "error": null,
@@ -54,13 +54,12 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "ok",
-      "checkedAt": "2026-12-10T18:57:54Z",
+      "status": "error",
+      "checkedAt": "2026-12-11T09:43:24Z",
       "lastSuccessAt": "2026-12-10T18:57:54Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": null,
-      "fetchedItemCount": 20
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "id": "nara",
@@ -106,6 +105,21 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-984053df56f4e264a894",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "publishedAt": "2026-12-11T05:05:00Z",
+      "ingestedAt": "2026-12-11T09:43:24Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-eaece3eb70d3431ba1c1",
       "sourceId": "nasa",
