@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T02:52:39Z",
-  "lastSuccessfulAt": "2026-12-12T02:52:39Z",
+  "generatedAt": "2026-12-12T18:06:54Z",
+  "lastSuccessfulAt": "2026-12-12T18:06:54Z",
   "sources": [
     {
       "id": "nasa",
@@ -10,12 +10,13 @@
       "feedUrl": "https://www.nasa.gov/feed/",
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
-      "status": "error",
-      "checkedAt": "2026-12-12T02:52:39Z",
-      "lastSuccessAt": "2026-12-11T09:43:24Z",
-      "lastPublishedAt": "2026-12-11T05:05:00Z",
-      "itemCount": 55,
-      "error": "HTTPError: Too Many Requests"
+      "status": "ok",
+      "checkedAt": "2026-12-12T18:06:54Z",
+      "lastSuccessAt": "2026-12-12T18:06:54Z",
+      "lastPublishedAt": "2026-12-12T05:05:00Z",
+      "itemCount": 56,
+      "error": null,
+      "fetchedItemCount": 10
     },
     {
       "id": "debrief",
@@ -25,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-12T02:52:39Z",
+      "checkedAt": "2026-12-12T18:06:54Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -39,10 +40,10 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-12T02:52:39Z",
-      "lastSuccessAt": "2026-12-12T02:52:39Z",
-      "lastPublishedAt": "2026-12-08T13:19:37Z",
-      "itemCount": 5,
+      "checkedAt": "2026-12-12T18:06:54Z",
+      "lastSuccessAt": "2026-12-12T18:06:54Z",
+      "lastPublishedAt": "2026-12-12T15:05:54Z",
+      "itemCount": 6,
       "error": null,
       "fetchedItemCount": 25
     },
@@ -54,8 +55,8 @@
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
       "status": "ok",
-      "checkedAt": "2026-12-12T02:52:39Z",
-      "lastSuccessAt": "2026-12-12T02:52:39Z",
+      "checkedAt": "2026-12-12T18:06:54Z",
+      "lastSuccessAt": "2026-12-12T18:06:54Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
       "error": null,
@@ -105,6 +106,36 @@
     }
   ],
   "items": [
+    {
+      "id": "black-vault-f7d4d1488d2bad99830d",
+      "sourceId": "black-vault",
+      "title": "Newly Released Audio Revisits the Air Force’s Historic 1952 UFO Press Conference",
+      "url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/",
+      "publishedAt": "2026-12-12T15:05:54Z",
+      "ingestedAt": "2026-12-12T18:06:54Z",
+      "summary": "On July 29, 1952, the U.S. Air Force held a press conference at the Pentagon following a series of widely publicized unidentified flying object (UFO) sightings over Washington, D.C., and the surrounding area. The incidents, which occurred primarily over two consecutive weekends…",
+      "category": "uap",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-e03642c0e30006854bd7",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "publishedAt": "2026-12-12T05:05:00Z",
+      "ingestedAt": "2026-12-12T18:06:54Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-984053df56f4e264a894",
       "sourceId": "nasa",
