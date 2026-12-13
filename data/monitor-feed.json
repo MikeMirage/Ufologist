@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:06:54Z",
-  "lastSuccessfulAt": "2026-12-12T18:06:54Z",
+  "generatedAt": "2026-12-13T07:33:35Z",
+  "lastSuccessfulAt": "2026-12-13T07:33:35Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-12T18:06:54Z",
-      "lastSuccessAt": "2026-12-12T18:06:54Z",
-      "lastPublishedAt": "2026-12-12T05:05:00Z",
-      "itemCount": 56,
+      "checkedAt": "2026-12-13T07:33:35Z",
+      "lastSuccessAt": "2026-12-13T07:33:35Z",
+      "lastPublishedAt": "2026-12-13T05:05:00Z",
+      "itemCount": 57,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-12T18:06:54Z",
+      "checkedAt": "2026-12-13T07:33:35Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-12T18:06:54Z",
-      "lastSuccessAt": "2026-12-12T18:06:54Z",
+      "checkedAt": "2026-12-13T07:33:35Z",
+      "lastSuccessAt": "2026-12-13T07:33:35Z",
       "lastPublishedAt": "2026-12-12T15:05:54Z",
       "itemCount": 6,
       "error": null,
@@ -55,8 +55,8 @@
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
       "status": "ok",
-      "checkedAt": "2026-12-12T18:06:54Z",
-      "lastSuccessAt": "2026-12-12T18:06:54Z",
+      "checkedAt": "2026-12-13T07:33:35Z",
+      "lastSuccessAt": "2026-12-13T07:33:35Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
       "error": null,
@@ -106,6 +106,21 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-f51bebbbf3b60b9547bf",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "publishedAt": "2026-12-13T05:05:00Z",
+      "ingestedAt": "2026-12-13T07:33:35Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "black-vault-f7d4d1488d2bad99830d",
       "sourceId": "black-vault",
