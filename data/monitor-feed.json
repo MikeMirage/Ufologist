@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T23:08:59Z",
-  "lastSuccessfulAt": "2026-12-13T23:08:59Z",
+  "generatedAt": "2026-12-14T10:44:12Z",
+  "lastSuccessfulAt": "2026-12-14T10:44:12Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-13T23:08:59Z",
-      "lastSuccessAt": "2026-12-13T23:08:59Z",
-      "lastPublishedAt": "2026-12-13T16:59:26Z",
-      "itemCount": 57,
+      "checkedAt": "2026-12-14T10:44:12Z",
+      "lastSuccessAt": "2026-12-14T10:44:12Z",
+      "lastPublishedAt": "2026-12-14T05:05:00Z",
+      "itemCount": 58,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-13T23:08:59Z",
+      "checkedAt": "2026-12-14T10:44:12Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-13T23:08:59Z",
-      "lastSuccessAt": "2026-12-13T23:08:59Z",
+      "checkedAt": "2026-12-14T10:44:12Z",
+      "lastSuccessAt": "2026-12-14T10:44:12Z",
       "lastPublishedAt": "2026-12-12T15:05:54Z",
       "itemCount": 6,
       "error": null,
@@ -54,12 +54,13 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "error",
-      "checkedAt": "2026-12-13T23:08:59Z",
-      "lastSuccessAt": "2026-12-13T07:33:35Z",
+      "status": "ok",
+      "checkedAt": "2026-12-14T10:44:12Z",
+      "lastSuccessAt": "2026-12-14T10:44:12Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "HTTPError: Bad Gateway"
+      "error": null,
+      "fetchedItemCount": 20
     },
     {
       "id": "nara",
@@ -105,6 +106,21 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-54b4333cadadf8c2b4c2",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "publishedAt": "2026-12-14T05:05:00Z",
+      "ingestedAt": "2026-12-14T10:44:12Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-f51bebbbf3b60b9547bf",
       "sourceId": "nasa",
