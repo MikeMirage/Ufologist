@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:44:12Z",
-  "lastSuccessfulAt": "2026-12-14T10:44:12Z",
+  "generatedAt": "2026-12-15T07:58:39Z",
+  "lastSuccessfulAt": "2026-12-15T07:58:39Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-14T10:44:12Z",
-      "lastSuccessAt": "2026-12-14T10:44:12Z",
-      "lastPublishedAt": "2026-12-14T05:05:00Z",
-      "itemCount": 58,
+      "checkedAt": "2026-12-15T07:58:39Z",
+      "lastSuccessAt": "2026-12-15T07:58:39Z",
+      "lastPublishedAt": "2026-12-15T05:05:00Z",
+      "itemCount": 60,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-14T10:44:12Z",
+      "checkedAt": "2026-12-15T07:58:39Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-14T10:44:12Z",
-      "lastSuccessAt": "2026-12-14T10:44:12Z",
+      "checkedAt": "2026-12-15T07:58:39Z",
+      "lastSuccessAt": "2026-12-15T07:58:39Z",
       "lastPublishedAt": "2026-12-12T15:05:54Z",
       "itemCount": 6,
       "error": null,
@@ -54,13 +54,12 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "ok",
-      "checkedAt": "2026-12-14T10:44:12Z",
+      "status": "error",
+      "checkedAt": "2026-12-15T07:58:39Z",
       "lastSuccessAt": "2026-12-14T10:44:12Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": null,
-      "fetchedItemCount": 20
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "id": "nara",
@@ -106,6 +105,36 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-42cef52d9ffa73746922",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "publishedAt": "2026-12-15T05:05:00Z",
+      "ingestedAt": "2026-12-15T07:58:39Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-f66937d94665667496ae",
+      "sourceId": "nasa",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "publishedAt": "2026-12-14T19:08:48Z",
+      "ingestedAt": "2026-12-15T07:58:39Z",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while…",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-54b4333cadadf8c2b4c2",
       "sourceId": "nasa",
