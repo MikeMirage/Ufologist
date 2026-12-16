@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T14:53:59Z",
-  "lastSuccessfulAt": "2026-12-16T14:53:59Z",
+  "generatedAt": "2026-12-16T22:38:09Z",
+  "lastSuccessfulAt": "2026-12-16T22:38:09Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-16T14:53:59Z",
-      "lastSuccessAt": "2026-12-16T14:53:59Z",
-      "lastPublishedAt": "2026-12-16T13:16:11Z",
-      "itemCount": 62,
+      "checkedAt": "2026-12-16T22:38:09Z",
+      "lastSuccessAt": "2026-12-16T22:38:09Z",
+      "lastPublishedAt": "2026-12-16T21:08:26Z",
+      "itemCount": 64,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-16T14:53:59Z",
+      "checkedAt": "2026-12-16T22:38:09Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,10 +40,10 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-16T14:53:59Z",
-      "lastSuccessAt": "2026-12-16T14:53:59Z",
-      "lastPublishedAt": "2026-12-12T15:05:54Z",
-      "itemCount": 6,
+      "checkedAt": "2026-12-16T22:38:09Z",
+      "lastSuccessAt": "2026-12-16T22:38:09Z",
+      "lastPublishedAt": "2026-12-16T18:41:37Z",
+      "itemCount": 7,
       "error": null,
       "fetchedItemCount": 25
     },
@@ -55,11 +55,11 @@
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
       "status": "error",
-      "checkedAt": "2026-12-16T14:53:59Z",
+      "checkedAt": "2026-12-16T22:38:09Z",
       "lastSuccessAt": "2026-12-16T03:44:01Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "id": "nara",
@@ -105,6 +105,51 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-8e848783af9968bbba14",
+      "sourceId": "nasa",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "publishedAt": "2026-12-16T18:53:01Z",
+      "ingestedAt": "2026-12-16T22:38:09Z",
+      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in…",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "black-vault-9532889054ea320b8f3d",
+      "sourceId": "black-vault",
+      "title": "Bush Presidential Library Releases UAP Records as Outstanding FOIA Requests Face Delays of Up to 12 More Years",
+      "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/",
+      "publishedAt": "2026-12-16T18:41:37Z",
+      "ingestedAt": "2026-12-16T22:38:09Z",
+      "summary": "The George W. Bush Presidential Library has released a collection of records related to unidentified anomalous phenomena (UAP), including White House correspondence, reports involving unidentified objects and aircraft, congressional inquiries into UFOs, records referencing…",
+      "category": "uap",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-7e1ae5dbca1fab4131be",
+      "sourceId": "nasa",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "publishedAt": "2026-12-16T16:45:01Z",
+      "ingestedAt": "2026-12-16T22:38:09Z",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam…",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-02b589e44350dd09c0a8",
       "sourceId": "nasa",
