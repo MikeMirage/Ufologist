@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T03:44:01Z",
-  "lastSuccessfulAt": "2026-12-16T03:44:01Z",
+  "generatedAt": "2026-12-16T14:53:59Z",
+  "lastSuccessfulAt": "2026-12-16T14:53:59Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-16T03:44:01Z",
-      "lastSuccessAt": "2026-12-16T03:44:01Z",
-      "lastPublishedAt": "2026-12-16T00:30:35Z",
-      "itemCount": 60,
+      "checkedAt": "2026-12-16T14:53:59Z",
+      "lastSuccessAt": "2026-12-16T14:53:59Z",
+      "lastPublishedAt": "2026-12-16T13:16:11Z",
+      "itemCount": 62,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-16T03:44:01Z",
+      "checkedAt": "2026-12-16T14:53:59Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-16T03:44:01Z",
-      "lastSuccessAt": "2026-12-16T03:44:01Z",
+      "checkedAt": "2026-12-16T14:53:59Z",
+      "lastSuccessAt": "2026-12-16T14:53:59Z",
       "lastPublishedAt": "2026-12-12T15:05:54Z",
       "itemCount": 6,
       "error": null,
@@ -54,13 +54,12 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "ok",
-      "checkedAt": "2026-12-16T03:44:01Z",
+      "status": "error",
+      "checkedAt": "2026-12-16T14:53:59Z",
       "lastSuccessAt": "2026-12-16T03:44:01Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": null,
-      "fetchedItemCount": 20
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "nara",
@@ -106,6 +105,36 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-02b589e44350dd09c0a8",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "publishedAt": "2026-12-16T05:05:00Z",
+      "ingestedAt": "2026-12-16T14:53:59Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-999a3134b779590dab62",
+      "sourceId": "nasa",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "publishedAt": "2026-12-16T05:01:00Z",
+      "ingestedAt": "2026-12-16T14:53:59Z",
+      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-42cef52d9ffa73746922",
       "sourceId": "nasa",
