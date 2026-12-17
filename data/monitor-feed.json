@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:50:06Z",
-  "lastSuccessfulAt": "2026-12-17T02:50:06Z",
+  "generatedAt": "2026-12-17T09:45:13Z",
+  "lastSuccessfulAt": "2026-12-17T09:45:13Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-17T02:50:06Z",
-      "lastSuccessAt": "2026-12-17T02:50:06Z",
-      "lastPublishedAt": "2026-12-16T23:03:19Z",
-      "itemCount": 64,
+      "checkedAt": "2026-12-17T09:45:13Z",
+      "lastSuccessAt": "2026-12-17T09:45:13Z",
+      "lastPublishedAt": "2026-12-17T05:05:00Z",
+      "itemCount": 66,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-17T02:50:06Z",
+      "checkedAt": "2026-12-17T09:45:13Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-17T02:50:06Z",
-      "lastSuccessAt": "2026-12-17T02:50:06Z",
+      "checkedAt": "2026-12-17T09:45:13Z",
+      "lastSuccessAt": "2026-12-17T09:45:13Z",
       "lastPublishedAt": "2026-12-16T18:41:37Z",
       "itemCount": 7,
       "error": null,
@@ -55,11 +55,11 @@
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
       "status": "error",
-      "checkedAt": "2026-12-17T02:50:06Z",
+      "checkedAt": "2026-12-17T09:45:13Z",
       "lastSuccessAt": "2026-12-16T03:44:01Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "TimeoutError: The read operation timed out"
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "nara",
@@ -105,6 +105,36 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-ac6c5b06fb20a371d7f4",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "publishedAt": "2026-12-17T05:05:00Z",
+      "ingestedAt": "2026-12-17T09:45:13Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
+    {
+      "id": "nasa-ca8660b6b6671a12c3c1",
+      "sourceId": "nasa",
+      "title": "Terra’s Parting Shot",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "ingestedAt": "2026-12-17T09:45:13Z",
+      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-8e848783af9968bbba14",
       "sourceId": "nasa",
