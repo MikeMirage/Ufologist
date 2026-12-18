@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:56:16Z",
-  "lastSuccessfulAt": "2026-12-18T16:56:16Z",
+  "generatedAt": "2026-12-18T21:09:02Z",
+  "lastSuccessfulAt": "2026-12-18T21:09:02Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-18T16:56:16Z",
-      "lastSuccessAt": "2026-12-18T16:56:16Z",
-      "lastPublishedAt": "2026-12-18T16:00:00Z",
-      "itemCount": 67,
+      "checkedAt": "2026-12-18T21:09:02Z",
+      "lastSuccessAt": "2026-12-18T21:09:02Z",
+      "lastPublishedAt": "2026-12-18T20:21:49Z",
+      "itemCount": 68,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-18T16:56:16Z",
+      "checkedAt": "2026-12-18T21:09:02Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-18T16:56:16Z",
-      "lastSuccessAt": "2026-12-18T16:56:16Z",
+      "checkedAt": "2026-12-18T21:09:02Z",
+      "lastSuccessAt": "2026-12-18T21:09:02Z",
       "lastPublishedAt": "2026-12-16T18:41:37Z",
       "itemCount": 7,
       "error": null,
@@ -54,12 +54,13 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "error",
-      "checkedAt": "2026-12-18T16:56:16Z",
-      "lastSuccessAt": "2026-12-17T20:34:04Z",
+      "status": "ok",
+      "checkedAt": "2026-12-18T21:09:02Z",
+      "lastSuccessAt": "2026-12-18T21:09:02Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "error": null,
+      "fetchedItemCount": 20
     },
     {
       "id": "nara",
@@ -105,6 +106,21 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-f0fc7e3dd2a16d8298b3",
+      "sourceId": "nasa",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "publishedAt": "2026-12-18T16:56:28Z",
+      "ingestedAt": "2026-12-18T21:09:02Z",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer…",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-0ddeeddd910a9ef9ef58",
       "sourceId": "nasa",
