@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:28:36Z",
-  "lastSuccessfulAt": "2026-12-19T00:28:36Z",
+  "generatedAt": "2026-12-19T05:44:52Z",
+  "lastSuccessfulAt": "2026-12-19T05:44:52Z",
   "sources": [
     {
       "id": "nasa",
@@ -11,10 +11,10 @@
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:28:36Z",
-      "lastSuccessAt": "2026-12-19T00:28:36Z",
-      "lastPublishedAt": "2026-12-18T23:22:21Z",
-      "itemCount": 68,
+      "checkedAt": "2026-12-19T05:44:52Z",
+      "lastSuccessAt": "2026-12-19T05:44:52Z",
+      "lastPublishedAt": "2026-12-19T05:05:00Z",
+      "itemCount": 69,
       "error": null,
       "fetchedItemCount": 10
     },
@@ -26,7 +26,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-19T00:28:36Z",
+      "checkedAt": "2026-12-19T05:44:52Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +40,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-19T00:28:36Z",
-      "lastSuccessAt": "2026-12-19T00:28:36Z",
+      "checkedAt": "2026-12-19T05:44:52Z",
+      "lastSuccessAt": "2026-12-19T05:44:52Z",
       "lastPublishedAt": "2026-12-16T18:41:37Z",
       "itemCount": 7,
       "error": null,
@@ -55,7 +55,7 @@
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
       "status": "error",
-      "checkedAt": "2026-12-19T00:28:36Z",
+      "checkedAt": "2026-12-19T05:44:52Z",
       "lastSuccessAt": "2026-12-18T21:09:02Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
@@ -105,6 +105,21 @@
     }
   ],
   "items": [
+    {
+      "id": "nasa-721dbb573d6945857aaa",
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "publishedAt": "2026-12-19T05:05:00Z",
+      "ingestedAt": "2026-12-19T05:44:52Z",
+      "summary": "",
+      "category": "sky-context",
+      "kind": "update",
+      "editorialStatus": "unreviewed",
+      "observedAt": null,
+      "location": null,
+      "caseIds": []
+    },
     {
       "id": "nasa-f0fc7e3dd2a16d8298b3",
       "sourceId": "nasa",
