@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T07:55:21Z",
-  "lastSuccessfulAt": "2026-12-21T07:55:21Z",
+  "generatedAt": "2026-12-21T17:54:10Z",
+  "lastSuccessfulAt": "2026-12-21T17:54:10Z",
   "sources": [
     {
       "id": "nasa",
@@ -10,13 +10,12 @@
       "feedUrl": "https://www.nasa.gov/feed/",
       "kind": "institution",
       "description": "Ciencia y contexto del cielo. RSS general, filtrado por relevancia UAP o aeroespacial.",
-      "status": "ok",
-      "checkedAt": "2026-12-21T07:55:21Z",
+      "status": "error",
+      "checkedAt": "2026-12-21T17:54:10Z",
       "lastSuccessAt": "2026-12-21T07:55:21Z",
       "lastPublishedAt": "2026-12-21T05:05:00Z",
       "itemCount": 71,
-      "error": null,
-      "fetchedItemCount": 10
+      "error": "ValueError: Declaraciones XML externas no permitidas"
     },
     {
       "id": "debrief",
@@ -26,7 +25,7 @@
       "kind": "media",
       "description": "Cobertura periodística de UAP, ciencia y tecnología. Publicación no equivale a verificación.",
       "status": "error",
-      "checkedAt": "2026-12-21T07:55:21Z",
+      "checkedAt": "2026-12-21T17:54:10Z",
       "lastSuccessAt": "2026-11-18T09:09:37Z",
       "lastPublishedAt": "2026-11-17T23:34:27Z",
       "itemCount": 6,
@@ -40,8 +39,8 @@
       "kind": "archive",
       "description": "Publicaciones documentales y archivos. Se filtran temas ajenos al fenómeno UAP.",
       "status": "ok",
-      "checkedAt": "2026-12-21T07:55:21Z",
-      "lastSuccessAt": "2026-12-21T07:55:21Z",
+      "checkedAt": "2026-12-21T17:54:10Z",
+      "lastSuccessAt": "2026-12-21T17:54:10Z",
       "lastPublishedAt": "2026-12-16T18:41:37Z",
       "itemCount": 7,
       "error": null,
@@ -54,12 +53,13 @@
       "feedUrl": "https://cnes-geipan.fr/rss.xml",
       "kind": "institution",
       "description": "Actualidad institucional de baja frecuencia; el RSS no es un flujo de avistamientos.",
-      "status": "error",
-      "checkedAt": "2026-12-21T07:55:21Z",
-      "lastSuccessAt": "2026-12-20T22:21:29Z",
+      "status": "ok",
+      "checkedAt": "2026-12-21T17:54:10Z",
+      "lastSuccessAt": "2026-12-21T17:54:10Z",
       "lastPublishedAt": "2026-11-03T00:00:00Z",
       "itemCount": 21,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "error": null,
+      "fetchedItemCount": 20
     },
     {
       "id": "nara",
